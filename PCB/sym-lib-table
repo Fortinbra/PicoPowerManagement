@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TPS55289") (type "KiCad") (uri "${KIPRJMOD}/Library/TPS55289RYQR/KiCADv6/2026-05-19_00-49-03.kicad_sym") (options "") (descr ""))
+)
